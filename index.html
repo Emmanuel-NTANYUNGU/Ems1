@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Mon site statique</title>
+  <style>
+    /* Reset simple */
+    * { box-sizing: border-box; margin: 0; padding: 0; }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      line-height: 1.6;
+      color: #333;
+      background-color: #f5f5f5;
+    }
+
+    header {
+      background: #1e293b;
+      color: #fff;
+      padding: 1.5rem 1rem;
+    }
+
+    header h1 {
+      text-align: center;
+      margin-bottom: 0.5rem;
+    }
+
+    nav ul {
+      list-style: none;
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+    }
+
+    nav a {
+      color: #fff;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    nav a:hover {
+      text-decoration: underline;
+    }
+
+    .container {
+      max-width: 1000px;
+      margin: auto;
+      padding: 2rem 1rem;
+    }
+
+    .hero {
+      background: #e2e8f0;
+      padding: 2rem;
+      border-radius: 8px;
+      margin-bottom: 2rem;
+      text-align: center;
+    }
+
+    .sections {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 1.5rem;
+    }
+
+    .card {
+      background: #fff;
+      padding: 1.5rem;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    }
+
+    .card h3 {
+      margin-bottom: 0.5rem;
+      color: #1e293b;
+    }
+
+    footer {
+      background: #1e293b;
+      color: #fff;
+      text-align: center;
+      padding: 1rem;
+      margin-top: 2rem;
+    }
+
+    @media (max-width: 600px) {
+      nav ul {
+        flex-direction: column;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <h1>Mon Site Statique</h1>
+    <nav>
+      <ul>
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#services">Services</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <main class="container">
+    <section id="accueil" class="hero">
+      <h2>Bienvenue</h2>
+      <p>Voici un exemple simple de site statique réalisé uniquement avec HTML et CSS.</p>
+    </section>
+
+    <section id="services" class="sections">
+      <div class="card">
+        <h3>Rapide</h3>
+        <p>Un site statique est léger et se charge très rapidement.</p>
+      </div>
+      <div class="card">
+        <h3>Sécurisé</h3>
+        <p>Pas de base de données ni de code serveur à exploiter.</p>
+      </div>
+      <div class="card">
+        <h3>Simple</h3>
+        <p>Facile à héberger sur GitHub Pages, Netlify ou Vercel.</p>
+      </div>
+    </section>
+
+    <section id="contact" class="hero" style="margin-top: 2rem;">
+      <h2>Contact</h2>
+      <p>Email : contact@monsite.fr</p>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 - Mon Site Statique</p>
+  </footer>
+
+</body>
+</html>
